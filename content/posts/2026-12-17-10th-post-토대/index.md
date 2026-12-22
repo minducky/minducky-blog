@@ -1,5 +1,5 @@
 ---
-title: “토대"
+title: 토대
 date: 2026-12-17T16:28:00+09:00
 draft: false
 ---
