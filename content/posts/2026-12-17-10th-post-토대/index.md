@@ -22,7 +22,7 @@ draft: false
 스스로를 지탱할 것이 없으면, 인간은 도피한다.
 
 <figure>
-    <img src=“10th_post_walking.JPG" alt=“Dartmoor">
+    <img src="10th_post_walking.JPG" alt="Dartmoor">
 	<figcaption>다트무어 국립공원 순례.</figcaption>
 </figure>
 
