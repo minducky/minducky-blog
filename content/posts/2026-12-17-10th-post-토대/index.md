@@ -23,7 +23,7 @@ draft: false
 
 <figure>
     <img src="10th_post_walking.JPG" alt="Dartmoor">
-	<figcaption>다트무어 국립공원 순례.</figcaption>
+	<figcaption>다트무어 국립공원.</figcaption>
 </figure>
 
 ---
